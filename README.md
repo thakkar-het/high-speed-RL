@@ -1,4 +1,4 @@
-# DHAV-Hy high-speed locomotion: team 8914
+# DHAV-Hy high-speed locomotion: team 8914 
 
 One blind (proprioception-only) reinforcement-learning policy for xTerra's DHAV-Hy wheeled-legged quadruped, trained
 in simulation with [mjlab](https://github.com/mujocolab/mjlab) (MuJoCo Warp) and rsl_rl PPO.
