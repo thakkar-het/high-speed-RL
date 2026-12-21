@@ -1,6 +1,6 @@
 # Package versions this repository was developed and tested against.
 #
-#   pip install -e .
+#   pip install -e  .
 #   pip install -r requirements.txt
 #
 # These are the exact versions in our environment. They are a known-good set,
